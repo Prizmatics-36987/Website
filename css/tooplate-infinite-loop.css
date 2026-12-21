@@ -244,31 +244,6 @@ blockquote {
     padding-bottom: 100px;
 }
 
-.tm-content-box {
-    padding-top: 20px;
-    padding-bottom: 40px;
-}
-
-.tm-text-primary {
-    color: #37a;
-}
-
-.tm-font-big {
-    font-size: 2rem;
-}
-
-.tm-btn-primary {
-    color: white;
-    background-color: #369;
-    padding: 14px 30px;
-}
-
-.tm-btn-primary:hover,
-.tm-btn-primary:focus {
-    color: white;
-    background-color: #38b;
-}
-
 .tm-section-title {
     font-size: 2.6rem;
     font-weight: normal;
