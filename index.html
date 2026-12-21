@@ -270,7 +270,7 @@
 
         $("a").on("click", function (event) {
             if (this.hash !== "") {
-                event.preventEvent();
+                event.preventDefault();
                 var hash = this.hash;
 
                 $("html, body").animate(
