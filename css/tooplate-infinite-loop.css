@@ -140,7 +140,7 @@ blockquote {
 
 #infinite {
     background-color: #222;
-    background-image: url(../img/1.png);
+    background-image: url(../assets/images/1.png);
     background-repeat: no-repeat;
     height: 100vh;
     min-height: 375px;
@@ -515,7 +515,7 @@ figure.effect-honey:hover h2 i {
 #contact {
     color: white;
     background-color: #001828;
-    background-image: url(../img/contact.jpg);
+    background-image: url(../assets/images/contact.jpg);
     background-position: center;
     background-repeat: no-repeat;
     min-height: 980px;
